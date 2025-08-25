@@ -1,0 +1,470 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CheetahBrand Shop - Premium Clothing</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="shop.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">
+                    <span class="brand-name">Cheetah<span class="highlight">Brand.</span></span>
+                </a>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="/index.html" >Home</a></li>
+                    <li><a href="/Shop/shop.html" class="active">Shop</a></li>
+                    <!-- <li><a href="collections.html">Collections</a></li> -->
+                    <li><a href="/About-Nav/about.html">About</a></li>
+                    <li><a href="/Contact-nav/Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- User Actions -->
+            <div class="user-actions">
+                <a href="#" class="action-icon"><i class="fas fa-search"></i></a>
+                <a href="#" class="action-icon"><i class="fas fa-user"></i></a>
+                <a href="#" class="action-icon cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">3</span>
+                </a>
+                <button class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="shop-hero">
+        <div class="container">
+            <h1>Premium Collection</h1>
+            <p>Elevate your style with our exclusive designs</p>
+        </div>
+    </section>
+
+    <!-- Filter and Sort Section -->
+    <section class="filter-section">
+        <div class="container filter-container">
+            <!-- Category Filter -->
+            <div class="filter-group">
+                <select name="category" id="category-filter">
+                    <option value="">All Categories</option>
+                    <option value="shirts">Shirts</option>
+                    <option value="pants">Pants</option>
+                    <option value="jackets">Jackets</option>
+                    <option value="accessories">Accessories</option>
+                </select>
+            </div>
+            
+            <!-- Size Filter -->
+            <div class="filter-group">
+                <select name="size" id="size-filter">
+                    <option value="">All Sizes</option>
+                    <option value="xs">XS</option>
+                    <option value="s">S</option>
+                    <option value="m">M</option>
+                    <option value="l">L</option>
+                    <option value="xl">XL</option>
+                </select>
+            </div>
+            
+            <!-- Price Range Filter -->
+            <div class="filter-group">
+                <select name="price" id="price-filter">
+                    <option value="">All Prices</option>
+                    <option value="0-50">$0 - $50</option>
+                    <option value="50-100">$50 - $100</option>
+                    <option value="100-200">$100 - $200</option>
+                    <option value="200+">$200+</option>
+                </select>
+            </div>
+            
+            <!-- Sort Options -->
+            <div class="filter-group sort-group">
+                <select name="sort" id="sort-options">
+                    <option value="featured">Featured</option>
+                    <option value="newest">Newest</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Shop Content -->
+    <main class="shop-content">
+        <div class="container">
+            <!-- Premium Collection Section -->
+            <section class="product-section premium-collection">
+                <!-- Section Title -->
+                <div class="section-header">
+                    <h2>Premium Collection</h2>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+                
+                <!-- Product Grid -->
+                <div class="product-grid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card">
+                        <div class="product-badge">New</div>
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Luxury Silk Shirt">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Luxury Silk Shirt</h3>
+                            <p class="product-category">Men's Shirts</p>
+                            <div class="product-price">
+                                <span class="current-price">$129.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 2 -->
+                    <div class="product-card">
+                        <div class="product-badge sale">Sale</div>
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Cashmere Sweater">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Cashmere Sweater</h3>
+                            <p class="product-category">Women's Knitwear</p>
+                            <div class="product-price">
+                                <span class="original-price">$199.99</span>
+                                <span class="current-price">$159.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Italian Leather Jacket">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Italian Leather Jacket</h3>
+                            <p class="product-category">Men's Outerwear</p>
+                            <div class="product-price">
+                                <span class="current-price">$349.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Designer Wool Coat">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Designer Wool Coat</h3>
+                            <p class="product-category">Women's Outerwear</p>
+                            <div class="product-price">
+                                <span class="current-price">$279.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Featured Products Section -->
+            <section class="product-section featured-products">
+                <!-- Section Title -->
+                <div class="section-header">
+                    <h2>Featured Products</h2>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+                
+                <!-- Product Grid -->
+                <div class="product-grid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Premium Denim Jeans">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Denim Jeans</h3>
+                            <p class="product-category">Men's Pants</p>
+                            <div class="product-price">
+                                <span class="current-price">$89.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 2 -->
+                    <div class="product-card">
+                        <div class="product-badge">Bestseller</div>
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Merino Wool Cardigan">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Merino Wool Cardigan</h3>
+                            <p class="product-category">Women's Knitwear</p>
+                            <div class="product-price">
+                                <span class="current-price">$119.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 3 -->
+                    <div class="product-card">
+                        <div class="product-badge sale">Sale</div>
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Tailored Blazer">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Tailored Blazer</h3>
+                            <p class="product-category">Men's Formal Wear</p>
+                            <div class="product-price">
+                                <span class="original-price">$229.99</span>
+                                <span class="current-price">$189.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Silk Blouse">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Silk Blouse</h3>
+                            <p class="product-category">Women's Tops</p>
+                            <div class="product-price">
+                                <span class="current-price">$99.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Limited Edition Section -->
+            <section class="product-section limited-edition">
+                <!-- Section Title -->
+                <div class="section-header">
+                    <h2>Limited Edition</h2>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+                
+                <!-- Product Grid -->
+                <div class="product-grid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card">
+                        <div class="product-badge limited">Limited</div>
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Designer Collaboration Shirt">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Designer Collaboration Shirt</h3>
+                            <p class="product-category">Limited Collection</p>
+                            <div class="product-price">
+                                <span class="current-price">$179.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 2 -->
+                    <div class="product-card">
+                        <div class="product-badge limited">Limited</div>
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Handcrafted Leather Belt">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Handcrafted Leather Belt</h3>
+                            <p class="product-category">Accessories</p>
+                            <div class="product-price">
+                                <span class="current-price">$149.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 3 -->
+                    <div class="product-card">
+                        <div class="product-badge limited">Limited</div>
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Signature Dress">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Signature Dress</h3>
+                            <p class="product-category">Women's Dresses</p>
+                            <div class="product-price">
+                                <span class="current-price">$249.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 4 -->
+                    <div class="product-card">
+                        <div class="product-badge limited">Limited</div>
+                        <div class="product-image">
+                            <img src="/api/placeholder/400/500" alt="Luxury Watch">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Luxury Watch</h3>
+                            <p class="product-category">Accessories</p>
+                            <div class="product-price">
+                                <span class="current-price">$399.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join Our VIP List</h2>
+                <p>Subscribe to get special offers, free giveaways, and exclusive deals.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand Info -->
+                <div class="footer-column brand-column">
+                    <div class="footer-logo">
+                        <span class="brand-name">Cheetah<span class="highlight">Brand</span></span>
+                    </div>
+                    <p>Premium clothing for the modern lifestyle. Quality, style, and comfort in every piece.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Featured</a></li>
+                        <li><a href="#">Collections</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Customer Care -->
+                <div class="footer-column">
+                    <h3>Customer Care</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Store Policy</a></li>
+                        <li><a href="#">Payment Methods</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Company Info -->
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Affiliate Program</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Footer -->
+            <div class="bottom-footer">
+                <div class="copyright">
+                    &copy; 2025 CheetahBrand. All Rights Reserved.
+                </div>
+                <div class="payment-methods">
+                    <img src="/api/placeholder/240/30" alt="Payment Methods">
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+</body>
+</html>

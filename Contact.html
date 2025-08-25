@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CheetahBrand. - Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<!-- Navbar section -->
+    <header>
+        <nav class="navbar flex container">
+            <a href="#" class="logo">
+                Cheetah<span>Brand.</span>
+            </a>
+            <ul class="navlist flex">
+                <li>
+                    <a href="/index.html" class="link link-active">Home</a>
+                </li>
+                <li>
+                    <a href="/Shop/shop.html" class="link">Shop</a>
+                </li>
+                <li>
+                    <a href="/About-Nav/about.html" class="link">About</a>
+                </li>
+                <li>
+                    <a href="/Contact-nav/Contact.html" class="link">Contact</a>
+                </li>
+                <li class="nav-icons flex">
+                    <a href="#" class="icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+                    <a href="Log in/LogIn.html/logIn.html" class="icon">
+                        <i class="fa-solid fa-user"></i>
+                    </a>
+                    <a href="#" class="icon icon-active">
+                        <i class="fa-solid fa-shopping-bag"></i>
+                    </a>
+                </li>
+            </ul>
+            <!-- User Action -->
+         
+            <a href="#" class="hamburger" id="hamburger-menu">
+                <i class="fa-solid fa-bars"></i>
+            </a>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-header">
+                <h1>Contact <span class="brand-name">Cheetah<span class="brand-dot">Brand.</span></span></h1>
+                <p class="tagline">Premium clothing and accessories for men, women, and kids</p>
+            </div>
+            
+            <div class="contact-content">
+                <!-- Company Info Card -->
+                <div class="contact-card company-info">
+                    <h2>About Us</h2>
+                    <p><span class="highlight">Established:</span> 2015</p>
+                    <p><span class="highlight">Our Mission:</span> To provide premium clothing that combines comfort, style, and sustainability.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+
+                <!-- Store Locations -->
+                <div class="contact-card locations">
+                    <h2>Store Locations</h2>
+                    <div class="location">
+                        <h3>Flagship Store</h3>
+                        <p>123 Fashion Avenue</p>
+                        <p>New York, NY 10001</p>
+                        <p>Tel: (212) 555-1234</p>
+                        <p>Hours: Mon-Sat 10am-9pm, Sun 11am-6pm</p>
+                    </div>
+                    <div class="location">
+                        <h3>West Coast</h3>
+                        <p>456 Style Boulevard</p>
+                        <p>Los Angeles, CA 90210</p>
+                        <p>Tel: (310) 555-5678</p>
+                        <p>Hours: Mon-Sat 10am-8pm, Sun 12pm-6pm</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-card contact-form">
+                    <h2>Get in Touch</h2>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="customer-service">Customer Service</option>
+                                <option value="returns">Returns & Exchanges</option>
+                                <option value="wholesale">Wholesale Inquiries</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Customer Service Information -->
+            <div class="customer-service">
+                <h2>Customer Service</h2>
+                <div class="service-options">
+                    <div class="service-option">
+                        <i class="fas fa-phone-alt"></i>
+                        <h3>Call Us</h3>
+                        <p>1-800-CHEETAH (1-800-243-3824)</p>
+                        <p>Mon-Fri: 9am-6pm EST</p>
+                    </div>
+                    <div class="service-option">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email Us</h3>
+                        <p>support@cheetahbrand.com</p>
+                        <p>Response within 24 hours</p>
+                    </div>
+                    <div class="service-option">
+                        <i class="fas fa-comments"></i>
+                        <h3>Live Chat</h3>
+                        <p>Available on our website</p>
+                        <p>Mon-Sun: 8am-10pm EST</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <h2>Find Us</h2>
+                <div class="map-placeholder">
+                    <!-- This would be replaced with an actual map API in production -->
+                    <img src="/api/placeholder/800/300" alt="Store location map">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 <span class="brand-name">Cheetah<span class="brand-dot">Brand.</span></span> All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="contact.js"></script>
+</body>
+</html>

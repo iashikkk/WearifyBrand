@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6c5ce7, #a2644b);
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 450px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-header h2 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.login-header p {
+    color: #777;
+    font-size: 16px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 15px 15px 15px 45px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.input-box label {
+    position: absolute;
+    top: 15px;
+    left: 45px;
+    color: #999;
+    font-size: 16px;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    top: -10px;
+    left: 15px;
+    font-size: 14px;
+    background-color: white;
+    padding: 0 5px;
+    color: #6c5ce7;
+}
+
+.input-box input:focus {
+    border-color: #6c5ce7;
+}
+
+.input-box .icon {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: #999;
+    font-size: 18px;
+}
+
+.input-box .show-password {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    color: #999;
+    cursor: pointer;
+}
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.remember-forgot label {
+    color: #666;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.remember-forgot a {
+    color: #6c5ce7;
+    text-decoration: none;
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #6c5ce7;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #5a49d8;
+}
+
+.or-divider {
+    position: relative;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.or-divider:before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: #ddd;
+}
+
+.or-divider span {
+    position: relative;
+    background-color: white;
+    padding: 0 15px;
+    color: #777;
+}
+
+.social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.social-login button {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.social-login button i {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.google-btn {
+    color: #ea4335;
+}
+
+.google-btn:hover {
+    background-color: #fef1f0;
+}
+
+.facebook-btn {
+    color: #3b5998;
+}
+
+.facebook-btn:hover {
+    background-color: #f0f2f7;
+}
+
+.register-link {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+.register-link a {
+    color: #6c5ce7;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+    .login-box {
+        padding: 25px;
+    }
+    
+    .login-header h2 {
+        font-size: 24px;
+    }
+    
+    .input-box input {
+        padding: 12px 12px 12px 40px;
+    }
+    
+    .input-box .icon {
+        top: 12px;
+    }
+    
+    .input-box .show-password {
+        top: 12px;
+    }
+}

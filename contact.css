@@ -1,0 +1,521 @@
+/* Main Styles for CheetahBrand Contact Section */
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+:root {
+    --primary-clr: #e53935; /* Red color for brand accent */
+    --secondary-clr: #f5f5f5; /* Light gray for background */
+    --light-black: #333333;
+    --white-clr: #ffffff;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f9f9f9;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); */
+
+*{
+    /* it is use for clear space*/
+    margin: 0;
+    padding : 0;
+    box-sizing: 0;
+    font-family: "Poppins", sans-serif; /*it is use for change font*/
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+:root{
+    --white-clr: #fff;
+    --black-clr: #000;
+    --light-black: #333;
+    --primary-clr : #e6303d;
+    --secondary-clr: #eee;
+    --tag-clr:#7cc576;
+
+}
+
+
+/* Navbar Styling */
+header {
+    background: var(--white-clr);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    box-shadow: 0px 5px 14px 0.75px rgba(36, 11, 12, 0.05);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--light-black);
+}
+
+.link {
+    font-size: 0.95rem;
+    color: var(--light-black);
+    text-transform: uppercase;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.link:hover {
+    color: var(--primary-clr);
+}
+
+.icon {
+    font-size: 0.9rem;
+    color: var(--light-black);
+    background-color: var(--secondary-clr);
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    transition: background-color 0.3s ease;
+}
+
+.icon:hover,
+.icon-active {
+    background: var(--secondary-clr);
+    color: var(--primary-clr);
+}
+
+span,
+.link-active {
+    color: var(--primary-clr);
+}
+
+.navbar {
+    height: 12vh;
+    justify-content: space-between;
+}
+
+.navlist {
+    gap: 2.5rem;
+}
+
+.nav-icons {
+    gap: 0.8rem;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: var(--primary-clr);
+    color: var(--white-clr);
+    font-size: 10px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hamburger {
+    font-size: 1.7rem;
+    color: var(--primary-clr);
+    display: none;
+    cursor: pointer;
+}
+
+/* Mobile Responsive Styles */
+@media screen and (max-width: 992px) {
+    .navbar {
+        position: relative;
+    }
+    
+    .hamburger {
+        display: block;
+        z-index: 100;
+    }
+    
+    .navlist {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background-color: var(--white-clr);
+        flex-direction: column;
+        justify-content: center;
+        transition: right 0.5s ease;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    .navlist.active {
+        right: 0;
+    }
+    
+    .navlist li {
+        margin: 15px 0;
+    }
+    
+    .nav-icons {
+        margin-top: 20px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .logo {
+        font-size: 1.5rem;
+    }
+    
+    .navlist {
+        width: 80%;
+        padding: 20px;
+    }
+}
+/* Base Styles and Variables */
+:root {
+    --primary-color: #222;
+    --secondary-color: #f8f8f8;
+    --accent-color: #e63946; /* Red for the "Brand." text */
+    --text-color: #333;
+    --light-text: #777;
+    --border-color: #ddd;
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: #fff;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Contact Section Header */
+.contact-section {
+    padding: 80px 0;
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.contact-header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.brand-name {
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: #000;
+}
+
+.brand-dot {
+    color: var(--accent-color); /* Red color for "Brand." */
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: var(--light-text);
+}
+
+/* Contact Content Layout */
+.contact-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Contact Cards */
+.contact-card {
+    flex: 1;
+    min-width: 300px;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.contact-card h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.contact-card h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    background-color: var(--accent-color);
+}
+
+/* Company Info Card */
+.company-info p {
+    margin-bottom: 15px;
+}
+
+.highlight {
+    font-weight: 600;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    border-radius: 50%;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+/* Store Locations */
+.location {
+    margin-bottom: 30px;
+}
+
+.location:last-child {
+    margin-bottom: 0;
+}
+
+.location h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.location p {
+    margin-bottom: 5px;
+    color: var(--light-text);
+}
+
+/* Contact Form */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 2px rgba(230, 57, 70, 0.2);
+}
+
+.submit-btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.submit-btn:hover {
+    background-color: #d1242f;
+    transform: translateY(-2px);
+}
+
+/* Customer Service Section */
+.customer-service {
+    margin-bottom: 50px;
+}
+
+.customer-service h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.service-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.service-option {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    padding: 30px;
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.service-option:hover {
+    background-color: #fff;
+    box-shadow: var(--shadow);
+}
+
+.service-option i {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+.service-option h3 {
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+/* Map Section */
+.map-container {
+    text-align: center;
+}
+
+.map-container h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.map-placeholder {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.map-placeholder img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .contact-content {
+        flex-direction: column;
+    }
+    
+    .contact-card {
+        min-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-header h1 {
+        font-size: 2.5rem;
+    }
+    
+    .service-options {
+        flex-direction: column;
+    }
+    
+    .service-option {
+        min-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-section {
+        padding: 50px 0;
+    }
+    
+    .contact-header h1 {
+        font-size: 2rem;
+    }
+    
+    .contact-card {
+        padding: 20px;
+    }
+}
